@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Age Calculator</h1>
+
+        <div class="input-section">
+            <label for="dob">Enter Your Date of Birth::</label>
+            <input type="date" id="dob" max="">
+            <p class="error" id="error"></p>
+        </div>
+
+        <button onclick="calculateAge()">Calculate Age</button>
+
+        <div class="result" id="result">
+            <h2>Your Age</h2>
+            <div class="age-display">
+                <div class="age-box">
+                    <span class="age-number" id="yrs">0</span>
+                    <span class="age-label">Years</span>
+                </div>
+                <div class="age-box">
+                    <span class="age-number" id="mths">0</span>
+                    <span class="age-label">Months</span>
+                </div>
+                <div class="age-box">
+                    <span class="age-number" id="days">0</span>
+                    <span class="age-label">Days</span>
+                </div>
+            </div>
+
+            <div class="detail-info">
+                <p><strong>Total Months:</strong> <span id="tmths">0</span> months</p>
+                <p><strong>Total Weeks:</strong> <span id="tweeks">0</span> weeks</p>
+                <p><strong>Total Days:</strong> <span id="tdays">0</span> days</p>
+                <p><strong>Total Hours:</strong> <span id="thrs">0</span> hours</p>
+                <p><strong>Next Birthday:</strong> <span id="nextbday">-</span></p>
+            </div>
+        </div>
+    </div>
+    <script src="age.js"></script>
+</body>
+</html>
